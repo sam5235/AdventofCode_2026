@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+# Advent of Code asks that puzzle inputs not be shared publicly
+input*.txt
